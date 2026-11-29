@@ -82,9 +82,11 @@ class MainActivity : AppCompatActivity() {
         val howToBtn = makeMenuButton("كيفية اللعب", "#FFFFFF", "#1D1917") {
             AlertDialog.Builder(this)
                 .setTitle("كيفية اللعب")
-                .setMessage("• إنزال 12 قطعة ثم التحريك إلى نقطة متصلة.
-• عند تكوين صف يُزال من يد الخصم أولاً (ولو بقيت قطعة واحدة)، ومن الرقعة إذا فرغت يده.
-• إذا انحصر لاعب تسقط محاولته ويذهب الدور للخصم، وتنتهي اللعبة بحصر كل اللعب.")
+                .setMessage(
+                    "• إنزال 12 قطعة ثم التحريك إلى نقطة متصلة.\n" +
+                        "• عند تكوين صف يُزال من يد الخصم أولاً (ولو بقيت قطعة واحدة)، ومن الرقعة إذا فرغت يده.\n" +
+                        "• إذا انحصر لاعب تسقط محاولته ويذهب الدور للخصم، وتنتهي اللعبة بحصر كل اللعب."
+                )
                 .setPositiveButton("حسناً", null)
                 .show()
         }
@@ -116,8 +118,7 @@ class MainActivity : AppCompatActivity() {
         val soundText = if (SoundEffects.enabled) "مفعل" else "مغلق"
         AlertDialog.Builder(this)
             .setTitle("الإعدادات")
-            .setMessage("النمط: $modeText
-الصوت: $soundText")
+            .setMessage("النمط: $modeText\nالصوت: $soundText")
             .setPositiveButton("تبديل النمط (${if (state.aiEnabled) "لاعبان" else "ضد الجهاز"})") { _, _ ->
                 state = state.copy(aiEnabled = !state.aiEnabled)
                 showSettingsDialog()
