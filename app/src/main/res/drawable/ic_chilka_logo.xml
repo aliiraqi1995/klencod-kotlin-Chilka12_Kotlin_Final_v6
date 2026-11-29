@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Warm cream background card -->
+    <path
+        android:fillColor="#FAF5EC"
+        android:strokeColor="#4A2511"
+        android:strokeWidth="3.2"
+        android:pathData="M14,6 L106,6 A8,8 0 0,1 114,14 L114,106 A8,8 0 0,1 106,114 L14,114 A8,8 0 0,1 6,106 L6,14 A8,8 0 0,1 14,6 Z" />
+
+    <!-- Outer square -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1D1917"
+        android:strokeWidth="2.4"
+        android:pathData="M22,22 L98,22 L98,98 L22,98 Z" />
+
+    <!-- Middle square -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1D1917"
+        android:strokeWidth="2.2"
+        android:pathData="M35,35 L85,35 L85,85 L35,85 Z" />
+
+    <!-- Inner square -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1D1917"
+        android:strokeWidth="2.2"
+        android:pathData="M48,48 L72,48 L72,72 L48,72 Z" />
+
+    <!-- Midpoint connectors -->
+    <path
+        android:strokeColor="#1D1917"
+        android:strokeWidth="2"
+        android:pathData="M60,22 L60,48 M60,72 L60,98 M22,60 L48,60 M72,60 L98,60" />
+
+    <!-- Corner diagonals -->
+    <path
+        android:strokeColor="#1D1917"
+        android:strokeWidth="2"
+        android:pathData="M22,22 L48,48 M98,22 L72,48 M22,98 L48,72 M98,98 L72,72" />
+
+    <!-- Brown piece (top-left outer) -->
+    <path
+        android:fillColor="#6D3B1E"
+        android:strokeColor="#3B1E0E"
+        android:strokeWidth="1.5"
+        android:pathData="M22,16.5 A5.5,5.5 0 1,0 22,27.5 A5.5,5.5 0 1,0 22,16.5 Z" />
+
+    <!-- Brown piece (top middle) -->
+    <path
+        android:fillColor="#6D3B1E"
+        android:strokeColor="#3B1E0E"
+        android:strokeWidth="1.5"
+        android:pathData="M60,29.5 A5.5,5.5 0 1,0 60,40.5 A5.5,5.5 0 1,0 60,29.5 Z" />
+
+    <!-- Slate piece (right middle) -->
+    <path
+        android:fillColor="#B8C0C8"
+        android:strokeColor="#475569"
+        android:strokeWidth="1.5"
+        android:pathData="M98,54.5 A5.5,5.5 0 1,0 98,65.5 A5.5,5.5 0 1,0 98,54.5 Z" />
+
+    <!-- Slate piece (inner bottom-right) -->
+    <path
+        android:fillColor="#B8C0C8"
+        android:strokeColor="#475569"
+        android:strokeWidth="1.5"
+        android:pathData="M72,66.5 A5.5,5.5 0 1,0 72,77.5 A5.5,5.5 0 1,0 72,66.5 Z" />
+</vector>
